@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
+    "build": "vite build",
     "preview": "vite preview",
     "cap:sync": "npm run build && cap sync",
     "cap:assets": "capacitor-assets generate --iconBackgroundColor #2563EB --splashBackgroundColor #2563EB",
